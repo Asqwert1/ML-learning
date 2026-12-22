@@ -34,5 +34,5 @@
 
 \- Переобучение и откат модели: `python src/retrain.py` / `python src/retrain.py --rollback`
 
-\- Автоматические тесты: `pytest tests/test\_system.py`
+\- Автоматические тесты: `pytest tests/test_system.py`
 
