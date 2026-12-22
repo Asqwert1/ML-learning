@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/processed/
+data/*.db
+data/*.db.bak
+data/*.db-journal
+*.docx
+*.pdf
+~$*
+gen_*.py
+src/report_style.py
+diagrams/gerb.png
