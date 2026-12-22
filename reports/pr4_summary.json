@@ -1,0 +1,378 @@
+{
+  "costs": {
+    "cost_fp": 5000.0,
+    "cost_fn_raw": 120000.0,
+    "preventability": 0.4,
+    "cost_fn": 48000.0
+  },
+  "thresholds": {
+    "min_auc": 0.73,
+    "min_adv": 0.08,
+    "min_recall": 0.7,
+    "max_psi": 0.25
+  },
+  "test_rows": 19220,
+  "test_pos_count": 2278,
+  "test_table": [
+    {
+      "model": "Наиболее частый класс",
+      "roc_auc": 0.5,
+      "pr_auc": null,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "accuracy": 0.881477627471384
+    },
+    {
+      "model": "Правило (Чарльсон и длительность)",
+      "roc_auc": 0.6416749641834368,
+      "pr_auc": null,
+      "precision": 0.2090359529112313,
+      "recall": 0.5768217734855136,
+      "f1": 0.30686595049042503,
+      "accuracy": 0.6911550468262226
+    },
+    {
+      "model": "Градиентный бустинг (после подбора)",
+      "roc_auc": 0.7428485545219661,
+      "pr_auc": 0.33046683128241594,
+      "precision": 0.6343612334801763,
+      "recall": 0.06321334503950835,
+      "f1": 0.11497005988023952,
+      "accuracy": 0.8846514047866806
+    },
+    {
+      "model": "Логистическая регрессия, порог 0,5",
+      "roc_auc": 0.7430781764443665,
+      "pr_auc": 0.3335467190604081,
+      "precision": 0.610738255033557,
+      "recall": 0.07989464442493416,
+      "f1": 0.14130434782608695,
+      "accuracy": 0.8849115504682622
+    },
+    {
+      "model": "Логистическая регрессия, порог 0,09",
+      "roc_auc": 0.7430781764443665,
+      "pr_auc": 0.3335467190604081,
+      "precision": 0.19615692554043235,
+      "recall": 0.7528533801580334,
+      "f1": 0.3112240268578169,
+      "accuracy": 0.6050468262226847
+    }
+  ],
+  "ci_auc": [
+    0.7312605805752816,
+    0.7541284070131435
+  ],
+  "ci_diff": [
+    -0.0017415006234290209,
+    0.002297797452839142
+  ],
+  "opt_threshold": 0.09,
+  "flagged_pct": 45.5,
+  "cm_05": {
+    "tn": 16826,
+    "fp": 116,
+    "fn": 2096,
+    "tp": 182,
+    "loss": 101188000.0
+  },
+  "cm_opt": {
+    "tn": 9914,
+    "fp": 7028,
+    "fn": 563,
+    "tp": 1715,
+    "loss": 62164000.0
+  },
+  "slices": [
+    {
+      "slice": "Возраст: 0-30",
+      "count": 3730,
+      "pos_rate_pct": 5.8,
+      "roc_auc": 0.674,
+      "recall": 0.355
+    },
+    {
+      "slice": "Возраст: 31-45",
+      "count": 3820,
+      "pos_rate_pct": 8.0,
+      "roc_auc": 0.716,
+      "recall": 0.536
+    },
+    {
+      "slice": "Возраст: 46-60",
+      "count": 5971,
+      "pos_rate_pct": 10.3,
+      "roc_auc": 0.699,
+      "recall": 0.7
+    },
+    {
+      "slice": "Возраст: 61-75",
+      "count": 4011,
+      "pos_rate_pct": 18.8,
+      "roc_auc": 0.717,
+      "recall": 0.911
+    },
+    {
+      "slice": "Возраст: 76+",
+      "count": 1688,
+      "pos_rate_pct": 23.0,
+      "roc_auc": 0.695,
+      "recall": 0.923
+    },
+    {
+      "slice": "Тип госпитализации: Elective",
+      "count": 5952,
+      "pos_rate_pct": 8.3,
+      "roc_auc": 0.722,
+      "recall": 0.593
+    },
+    {
+      "slice": "Тип госпитализации: Emergency",
+      "count": 10741,
+      "pos_rate_pct": 14.7,
+      "roc_auc": 0.739,
+      "recall": 0.833
+    },
+    {
+      "slice": "Тип госпитализации: OPD",
+      "count": 2527,
+      "pos_rate_pct": 8.0,
+      "roc_auc": 0.696,
+      "recall": 0.512
+    }
+  ],
+  "top_perm": [
+    {
+      "feature": "comorbidity_count",
+      "importance": 0.03199180616116402
+    },
+    {
+      "feature": "los_days",
+      "importance": 0.022968540397445468
+    },
+    {
+      "feature": "ward_type",
+      "importance": 0.019679008141084385
+    },
+    {
+      "feature": "age",
+      "importance": 0.008645848372420528
+    },
+    {
+      "feature": "prev_admissions",
+      "importance": 0.008407675870648501
+    },
+    {
+      "feature": "insurance_type",
+      "importance": 0.004741731563836749
+    },
+    {
+      "feature": "bpl_card",
+      "importance": 0.003061179965443217
+    },
+    {
+      "feature": "admit_type",
+      "importance": 0.0027790315748539964
+    },
+    {
+      "feature": "primary_diagnosis",
+      "importance": 0.00138872809769095
+    },
+    {
+      "feature": "diagnosis_category",
+      "importance": 0.0012542870791210747
+    }
+  ],
+  "top_num_feats": [
+    "comorbidity_count",
+    "los_days",
+    "age"
+  ],
+  "pdp_trends": {
+    "comorbidity_count": [
+      0.0,
+      0.08258301847447198,
+      5.019999999999982,
+      0.199939849864233
+    ],
+    "los_days": [
+      1.0,
+      0.08487071292092295,
+      22.0,
+      0.21030953741109829
+    ],
+    "age": [
+      3.0,
+      0.0879199425656032,
+      87.0,
+      0.1507250541618844
+    ]
+  },
+  "local_cases": [
+    {
+      "case": "Верное срабатывание (пациент госпитализирован)",
+      "prob": 0.948,
+      "age": 61,
+      "charlson": 4,
+      "los": 47,
+      "hba1c": 5.1,
+      "contribs": [
+        [
+          "los_days",
+          "47",
+          0.305
+        ],
+        [
+          "comorbidity_count",
+          "7",
+          0.119
+        ],
+        [
+          "prev_admissions",
+          "6",
+          0.06
+        ]
+      ]
+    },
+    {
+      "case": "Ложное срабатывание (пациент не госпитализирован)",
+      "prob": 0.824,
+      "age": 93,
+      "charlson": 4,
+      "los": 29,
+      "hba1c": 6.8,
+      "contribs": [
+        [
+          "los_days",
+          "29",
+          0.268
+        ],
+        [
+          "comorbidity_count",
+          "5",
+          0.164
+        ],
+        [
+          "ward_type",
+          "ICU",
+          0.131
+        ]
+      ]
+    },
+    {
+      "case": "Пропуск (пациент госпитализирован)",
+      "prob": 0.013,
+      "age": 0,
+      "charlson": 0,
+      "los": 1,
+      "hba1c": 6.8,
+      "contribs": [
+        [
+          "insurance_type",
+          "Private",
+          -0.006
+        ],
+        [
+          "age",
+          "0",
+          -0.005
+        ],
+        [
+          "diagnosis_category",
+          "Obstetric",
+          -0.004
+        ]
+      ]
+    }
+  ],
+  "robustness": {
+    "base_auc": 0.7430781764443665,
+    "noise_auc": 0.7429983451260506,
+    "missing_auc": 0.7378064592423937
+  },
+  "corrupted_report": {
+    "ok": false,
+    "rows": 300,
+    "checks": {
+      "Q1 Присутствуют все обязательные поля схемы": {
+        "violations": 0,
+        "blocking": true
+      },
+      "Q2 admission_id не пуст и уникален в порции": {
+        "violations": 1,
+        "blocking": true
+      },
+      "Q3 los_days в диапазоне 1..90": {
+        "violations": 5,
+        "blocking": true
+      },
+      "Q4 age в диапазоне 0..110": {
+        "violations": 4,
+        "blocking": true
+      },
+      "Q5 Доля пропусков hba1c не более 15%": {
+        "violations": 1,
+        "blocking": false
+      },
+      "Q6 charlson_index >= 0": {
+        "violations": 3,
+        "blocking": false
+      },
+      "Q7 В порции не менее 100 записей": {
+        "violations": 0,
+        "blocking": true
+      }
+    }
+  },
+  "psi_features": [
+    "comorbidity_count",
+    "los_days"
+  ],
+  "batches": [
+    {
+      "batch": "batch_01",
+      "rows": 5855,
+      "quality_ok": true,
+      "actual_rate_pct": 11.94,
+      "mean_prob_pct": 12.03,
+      "roc_auc": 0.756,
+      "recall": 0.765,
+      "psi_1": 0.002,
+      "psi_2": 0.002
+    },
+    {
+      "batch": "batch_02",
+      "rows": 6144,
+      "quality_ok": true,
+      "actual_rate_pct": 12.3,
+      "mean_prob_pct": 12.07,
+      "roc_auc": 0.752,
+      "recall": 0.787,
+      "psi_1": 0.001,
+      "psi_2": 0.001
+    },
+    {
+      "batch": "batch_03",
+      "rows": 5923,
+      "quality_ok": true,
+      "actual_rate_pct": 11.14,
+      "mean_prob_pct": 11.6,
+      "roc_auc": 0.748,
+      "recall": 0.77,
+      "psi_1": 0.001,
+      "psi_2": 0.002
+    },
+    {
+      "batch": "batch_04",
+      "rows": 5980,
+      "quality_ok": true,
+      "actual_rate_pct": 11.77,
+      "mean_prob_pct": 11.92,
+      "roc_auc": 0.741,
+      "recall": 0.757,
+      "psi_1": 0.0,
+      "psi_2": 0.002
+    }
+  ]
+}
