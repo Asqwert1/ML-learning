@@ -1,0 +1,172 @@
+{
+  "train_rows": 76878,
+  "test_rows": 19220,
+  "pos_rate_pct": 11.85,
+  "num_cols": [
+    "los_days",
+    "num_procedures",
+    "charlson_index",
+    "hba1c",
+    "creatinine",
+    "haemoglobin",
+    "systolic_bp",
+    "age",
+    "bpl_card",
+    "comorbidity_count",
+    "prev_admissions",
+    "beds",
+    "teaching",
+    "n_diagnoses",
+    "charlson_high",
+    "lab_score"
+  ],
+  "cat_cols": [
+    "admit_type",
+    "ward_type",
+    "gender",
+    "insurance_type",
+    "name",
+    "state_hosp",
+    "tier",
+    "primary_diagnosis",
+    "diagnosis_category",
+    "age_group"
+  ],
+  "total_encoded_features": 123,
+  "reproducible": true,
+  "reg_results": {
+    "C": [
+      0.001,
+      0.003,
+      0.01,
+      0.03,
+      0.1,
+      0.3,
+      1.0,
+      3.0,
+      10.0
+    ],
+    "l1_auc": [
+      0.7381806518337022,
+      0.7442665639773661,
+      0.7479292796096082,
+      0.7490033653208477,
+      0.7493662043161992,
+      0.7491512747860748,
+      0.7488700601269309,
+      0.7487645605280902,
+      0.7487134368446442
+    ],
+    "l2_auc": [
+      0.7481537000509558,
+      0.749073980622293,
+      0.7492034015574851,
+      0.749056990705909,
+      0.7489197150330764,
+      0.7488855214291827,
+      0.748870470577099,
+      0.7488654759984074,
+      0.7488628205803585
+    ],
+    "l1_nz": [
+      9,
+      14,
+      17,
+      35,
+      59,
+      80,
+      88,
+      95,
+      100
+    ],
+    "l2_nz": [
+      123,
+      123,
+      123,
+      123,
+      123,
+      123,
+      123,
+      123,
+      123
+    ]
+  },
+  "best_l1_C": 0.1,
+  "best_l1_auc": 0.7493662043161992,
+  "best_l2_C": 0.01,
+  "best_l2_auc": 0.7492034015574851,
+  "top_l2_coefs": [
+    [
+      "num__los_days",
+      0.32255433860633315
+    ],
+    [
+      "cat__ward_type_General",
+      -0.3142337257950575
+    ],
+    [
+      "num__comorbidity_count",
+      0.30642577070429533
+    ],
+    [
+      "cat__ward_type_ICU",
+      0.28232255156371566
+    ],
+    [
+      "cat__insurance_type_Private",
+      -0.21611777645804212
+    ],
+    [
+      "cat__diagnosis_category_Obstetric",
+      -0.18534376738491223
+    ],
+    [
+      "num__prev_admissions",
+      0.1793657150554607
+    ],
+    [
+      "cat__primary_diagnosis_A41",
+      0.16885072618997415
+    ],
+    [
+      "num__age",
+      0.15908998817070444
+    ],
+    [
+      "cat__admit_type_Emergency",
+      0.158029505488828
+    ]
+  ],
+  "best_tree_depth": 6,
+  "tree_train_max_auc": 0.8530548934606141,
+  "tree_val_best_auc": 0.7258975157080958,
+  "tree_val_last_auc": 0.651961021083626,
+  "feature_benefit": {
+    "lr_base": 0.7491198996358619,
+    "lr_ext": 0.7492034015574851,
+    "gb_base": 0.7460602254581671,
+    "gb_ext": 0.745418257540919
+  },
+  "best_gb_params": {
+    "learning_rate": 0.03,
+    "max_depth": 3,
+    "max_iter": 300,
+    "min_samples_leaf": 50
+  },
+  "best_lr_params": {
+    "penalty": "l1",
+    "C": 0.1,
+    "class_weight": null
+  },
+  "winner": {
+    "model": "Логистическая регрессия (после подбора)",
+    "params": "{'penalty': 'l1', 'C': 0.1, 'class_weight': None}",
+    "roc_auc_mean": 0.7493662043161992,
+    "roc_auc_std": 0.0045267337890741366,
+    "pr_auc_mean": 0.3356354162603602,
+    "f1_mean": 0.14210473686835998,
+    "recall_mean": 0.08032488877033489,
+    "fit_time_sec": 5.134994539999752,
+    "date": "2026-12-21"
+  }
+}
