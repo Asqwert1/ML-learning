@@ -26,7 +26,7 @@
 
 \- Оценка, порог и проверки качества: `python src/evaluate.py`
 
-\- Пакетная обработка новой порции: `python src/process\_batch.py data/incoming/batch\_01.csv`
+\- Пакетная обработка новой порции: `python src/process_batch.py data/incoming/batch_01.csv`
 
 \- Запуск панели показателей: `streamlit run app/dashboard.py`
 
