@@ -20,6 +20,8 @@
 
 \- Подготовка данных и разбиение на порции: `python src/split_batches.py`
 
+\- Статистические тесты и графики EDA: `python src/eda.py`
+
 \- Обучение базовой модели v1: `python src/train.py`
 
 \- Оценка, порог и проверки качества: `python src/evaluate.py`
